@@ -8,7 +8,7 @@ endif()
 
 rock_gtest(
     pocolog_cpp_test
-    suite.cpp test_LogFile.cpp test_StreamDescription.cpp
+    suite.cpp test_LogFile.cpp test_StreamDescription.cpp test_Retime.cpp
     ${OPTIONAL_TESTS}
     DEPS pocolog_cpp
 )
