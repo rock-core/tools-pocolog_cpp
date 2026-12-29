@@ -25,6 +25,7 @@ rock_library(pocolog_cpp
         MultiFileIndex.cpp
         named_vector_helpers.cpp
         OwnedValue.cpp
+        Retime.cpp
         ${OPTIONAL_SOURCES}
     HEADERS
         FileStream.hpp
@@ -39,6 +40,7 @@ rock_library(pocolog_cpp
         Write.hpp
         named_vector_helpers.hpp
         OwnedValue.hpp
+        Retime.hpp
         ${OPTIONAL_HEADERS}
     DEPS_PKGCONFIG
         base-types
@@ -77,4 +79,11 @@ rock_executable(pocolog-extract
     DEPS pocolog_cpp
     DEPS_PLAIN
         Boost_PROGRAM_OPTIONS
+)
+
+rock_executable(pocolog-retime
+    SOURCES pocolog-retime_main.cpp
+    DEPS pocolog_cpp
+    DEPS_PLAIN
+        Boost_PROGRAM_OPTIONS Boost_FILESYSTEM
 )
